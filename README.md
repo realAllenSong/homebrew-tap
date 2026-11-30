@@ -1,9 +1,24 @@
 # realAllenSong/homebrew-tap
 
-Homebrew tap for [ThunderTalk](https://github.com/realAllenSong/ThunderTalk), free and open-source local voice input for macOS.
+Homebrew tap for realAllenSong's open-source tools.
+
+## ThunderTalk
+
+[ThunderTalk](https://github.com/realAllenSong/ThunderTalk): free and open-source local voice input for macOS.
 
 ```sh
 brew install --cask realallensong/tap/thundertalk
 ```
 
 Apple Silicon, macOS 15 (Sequoia) or later. The app updates itself; `brew upgrade --cask thundertalk` works too.
+
+## mcp-siesta
+
+[mcp-siesta](https://github.com/realAllenSong/mcp-siesta): one shared, sleeping copy of each local MCP server for
+every agent session (Claude Code, Codex, Cursor, Gemini CLI, Claude Desktop, Pi).
+
+```sh
+brew install realallensong/tap/mcp-siesta
+```
+
+macOS or Linux. Run `mcp-siesta restore` before `brew uninstall mcp-siesta`.
