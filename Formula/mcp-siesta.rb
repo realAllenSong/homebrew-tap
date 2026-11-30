@@ -9,7 +9,7 @@ class McpSiesta < Formula
   depends_on "python@3.13"
 
   def python3
-    Formula["python@3.13"].opt_bin/"python3.13"
+    formula_opt_bin("python@3.13")/"python3.13"
   end
 
   def install
