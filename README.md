@@ -12,6 +12,16 @@ brew install --cask realallensong/tap/thundertalk
 
 Apple Silicon, macOS 15 (Sequoia) or later. The app updates itself; `brew upgrade --cask thundertalk` works too.
 
+## Spill
+
+[Spill](https://github.com/realAllenSong/Spill): the menu bar items hidden behind a MacBook's notch, one click away.
+
+```sh
+brew install --cask realallensong/tap/spill
+```
+
+Apple Silicon, macOS 15 (Sequoia) or later. Allow Accessibility on first launch.
+
 ## mcp-siesta
 
 [mcp-siesta](https://github.com/realAllenSong/mcp-siesta): one shared, sleeping copy of each local MCP server for
