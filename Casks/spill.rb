@@ -1,7 +1,3 @@
-# Template for the Homebrew cask of Spill. It does not install from this repo: copy it to
-# Casks/spill.rb in the tap repo realAllenSong/homebrew-tap, next to thundertalk.rb and asmo.rb.
-# Fill in sha256 once the release zip exists: shasum -a 256 Spill-<version>.zip
-# When the version changes, update `version` and `sha256` together.
 cask "spill" do
   version "0.2.1"
   sha256 "e728d449bc5574089c27ddb1470df1f6eaf648e16752fbc43dea3618e4c8a105"
