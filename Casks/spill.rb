@@ -1,6 +1,6 @@
 cask "spill" do
-  version "0.2.5"
-  sha256 "aa9865015f343c528c62148c2e302d115a58bf6d2a49b1106f643cb01f6ef048"
+  version "0.2.6"
+  sha256 "5c715a3fd9cb4753910fe8e30f71eb01044ebe7a95a6eb55964b5f90b6e2ff4a"
 
   url "https://github.com/realAllenSong/Spill/releases/download/v#{version}/Spill-#{version}.zip"
   name "Spill"
