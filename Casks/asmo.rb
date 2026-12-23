@@ -1,6 +1,6 @@
 cask "asmo" do
-  version "2.17"
-  sha256 "5555c812ea7f43d5be991ac23a4cce3ac219805a75a44f44147819aeb9c78fc5"
+  version "2.18"
+  sha256 "6b40954823df60b75adb94ef26b8cf9a2adfd7d369bd20918f3a7e8fe5461d9a"
 
   url "https://github.com/realAllenSong/ASMO/releases/download/v#{version}/ASMO-v#{version}-macOS.zip"
   name "ASMO"
