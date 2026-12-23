@@ -22,6 +22,16 @@ brew install --cask realallensong/tap/spill
 
 Apple Silicon, macOS 15 (Sequoia) or later. Allow Accessibility on first launch.
 
+## Wemute
+
+[Wemute](https://github.com/realAllenSong/wemute): free and open-source file converter for images, video, audio, documents, PDF and e-books.
+
+```sh
+brew install --cask realallensong/tap/wemute
+```
+
+Apple Silicon, macOS 14 (Sonoma) or later. The app updates itself.
+
 ## mcp-siesta
 
 [mcp-siesta](https://github.com/realAllenSong/mcp-siesta): one shared, sleeping copy of each local MCP server for
