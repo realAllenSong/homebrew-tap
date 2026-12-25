@@ -1,17 +1,18 @@
 cask "spill" do
-  version "0.2.7"
-  sha256 "71211fdae55ec1af5f55e4e12fd8fea7594924be5bb904410408a66db3ba2651"
+  version "0.3.0"
+  sha256 "52224badfd474abe9199313de04ec02be0139e1c47e0269efbf726097667f43a"
 
   url "https://github.com/realAllenSong/Spill/releases/download/v#{version}/Spill-#{version}.zip"
   name "Spill"
   desc "Menu bar items behind the notch, one click away"
-  homepage "https://realallensong.github.io/Spill/"
+  homepage "https://spill.entropinia.com/"
 
   livecheck do
     url :url
     strategy :github_latest
   end
 
+  auto_updates true
   # The zip is built with scripts/build-app.sh, which builds for the Mac it runs on.
   # Remove this line if the release zip becomes universal.
   depends_on arch: :arm64
@@ -19,7 +20,10 @@ cask "spill" do
 
   app "Spill.app"
 
-  zap trash: "~/Library/Preferences/com.entropinia.spill.plist"
+  zap trash: [
+    "~/Library/Application Support/Spill",
+    "~/Library/Preferences/com.entropinia.spill.plist",
+  ]
 
   caveats <<~EOS
     On first launch, allow Accessibility in System Settings, Privacy & Security.
