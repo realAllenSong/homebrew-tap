@@ -1,6 +1,6 @@
 cask "thundertalk" do
-  version "1.32.1"
-  sha256 "ee9ad22b514bc42cb3d3e0b4338dd4a68ab5fd84a572dbb0fa851387b5d30f80"
+  version "1.32.2"
+  sha256 "7137d3c6c131c709bc81b12ecff31c3ff70f8c00861511d876a073c55fffcc3d"
 
   url "https://github.com/realAllenSong/ThunderTalk/releases/download/v#{version}/ThunderTalk-v#{version}-macOS.zip"
   name "ThunderTalk"
